@@ -1,0 +1,5 @@
+# Cargo ignores crate versions published less than 7 days ago when it
+# resolves new versions (cargo update, lock file maintenance).
+# Versions already in Cargo.lock are kept. Needs Cargo 1.100 or later.
+[registry]
+global-min-publish-age = "7 days"
